@@ -40,3 +40,5 @@ El sistema valida la disponibilidad de las canchas, controla horarios permitidos
 Brayan Ortega
 
 Estudiante de Tecnología en Sistemas - UNIMINUTO
+
+Repositorio publicado y gestionado mediante Git y GitHub.
